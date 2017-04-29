@@ -19,7 +19,7 @@ Within this repository, you will find source code templates for three primary co
 ##Defining stored procedures
 #Client
 ##Understanding the firmware stack
-##Uploading Arduino firmware
+##[[Uploading-firmware|Uploading firmware]]
 ##Sending HTTP requests
 ##Parsing JSON
 ##Identifying node clients
