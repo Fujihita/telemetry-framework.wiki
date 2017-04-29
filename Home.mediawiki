@@ -1,32 +1,35 @@
 Telemetry framework is an Internet of Things development template.
 
-===Project goal===
+=Project goal=
 The goal of telemetry framework is to increase adoption rate of telemetry by aiding the development of such systems. Cost reduction and high adaptability are key features of this project.
 
-===Content of this repository===
+=Content of this repository=
 Within this repository, you will find source code templates for three primary components of an IoT system that can be modified to suit your applications.
 
-#Server
-##Understanding the webstack
-##Deploying to Microsoft Azure cloud
-##Using the web interface
-##Interacting with REST API
-##Modifying REST API map
-##Modifying Tedious connector
-#Database
-##Creating user Logins
-##Defining tables
-##Defining stored procedures
-#Client
-##Understanding the firmware stack
-##[[Uploading-firmware|Uploading firmware]]
-##Sending HTTP requests
-##Parsing JSON
-##Identifying node clients
-##Switching port drivers
-##Dealing with latency
-##Dealing with serial buffer overflow
-##Dealing with SRAM overflow
-#Hardware
-##Configuring node client hardware
-##Using power supply map
+==Server==
+===Backend===
+#Understanding the webstack
+#Deploying to Microsoft Azure cloud
+#Interacting with REST API
+#Modifying REST API map
+#Modifying Tedious connector
+===Frontend===
+#Using the web interface
+==Database==
+#Creating user Logins
+#Defining tables
+#Defining stored procedures
+==Client==
+===Firmware===
+#Understanding the firmware stack
+#[[Uploading-firmware|Uploading firmware]]
+#Sending HTTP requests
+#Parsing JSON
+#Identifying node clients
+#Switching port drivers
+#Dealing with latency
+#Dealing with serial buffer overflow
+#Dealing with SRAM overflow
+===Hardware===
+#Configuring node client hardware
+#Using power supply map
