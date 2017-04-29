@@ -1,8 +1,6 @@
-# Uploading firmware
-
 Telemetry framework supports two types of node clients: SIM800A + Arduino client and ESP8266 client. This section documents the parameters that need to be changed in the firmware files before using them and how to upload the firmware to the actual hardware (Arduino or ESP8266) using Arduino IDE.
 
-## Modifying firmware parameters
+# Modifying firmware parameters
 
 By default, each client device can only open 10 ports. If you have Arduino Mega and need to operate more peripherals, you can increase the driver array size by changing this line
 
@@ -22,7 +20,7 @@ or for SIM800A_firmware.ino file, it's this line:
 ```
 #define HOST_URL ""
 ```
-### GPRS users only
+## GPRS users only
 
 Connecting to GPRS service requires additional credentials in particular, you'll need to change these header lines according to the SIM card you're using. This should be public information so when in doubt, contact your mobile company and ask them directly (or google it).
 
@@ -32,7 +30,7 @@ Connecting to GPRS service requires additional credentials in particular, you'll
 #define APN_PASSWORD ""
 ```
 
-## Uploading sketch using Arduino IDE
+# Uploading sketch using Arduino IDE
 
 Choose the correct firmware file in /Client firmware to compile in [Arduino IDE](https://www.arduino.cc/en/Main/Software). You will need [DriverManager library](https://github.com/Fujihita/telemetry-framework/tree/master/Client/DriverManager), which you can only get from this repository. Download the entire folder and put it in /libraries folder of your IDE's directory.
 
